@@ -1,0 +1,242 @@
+[
+ {
+  "group": "acme-logistics",
+  "kind": "current",
+  "q": "What plan is Acme Logistics on?",
+  "all": [
+   "Growth"
+  ],
+  "old": [
+   "Starter"
+  ]
+ },
+ {
+  "group": "acme-logistics",
+  "kind": "history",
+  "q": "What plan was Acme Logistics on before Growth?",
+  "all": [
+   "Starter"
+  ]
+ },
+ {
+  "group": "acme-logistics",
+  "kind": "current",
+  "q": "How many seats does Acme Logistics have?",
+  "all": [
+   "25"
+  ],
+  "old": [
+   "10 seats"
+  ]
+ },
+ {
+  "group": "acme-logistics",
+  "kind": "current",
+  "q": "Who is the main contact at Acme Logistics?",
+  "all": [
+   "Tom Becker"
+  ],
+  "old": [
+   "Priya Shah"
+  ]
+ },
+ {
+  "group": "acme-logistics",
+  "kind": "history",
+  "q": "Who was Acme's contact before Tom Becker?",
+  "all": [
+   "Priya Shah"
+  ]
+ },
+ {
+  "group": "acme-logistics",
+  "kind": "current",
+  "q": "Does Acme Logistics still have the 15% discount?",
+  "all": [
+   "15%"
+  ],
+  "check": "ended"
+ },
+ {
+  "group": "bluefin-health",
+  "kind": "current",
+  "q": "When does Bluefin Health renew?",
+  "all": [
+   "2027"
+  ],
+  "old": [
+   "2026-10-01",
+   "October 1"
+  ]
+ },
+ {
+  "group": "bluefin-health",
+  "kind": "current",
+  "q": "Is the SSO login problem NB-4417 still open?",
+  "all": [
+   "3.18"
+  ]
+ },
+ {
+  "group": "bluefin-health",
+  "kind": "current",
+  "q": "Where is Bluefin Health's data stored?",
+  "all": [
+   "Frankfurt"
+  ]
+ },
+ {
+  "group": "cobalt-studio",
+  "kind": "current",
+  "q": "What plan is Cobalt Studio on now?",
+  "all": [
+   "Starter"
+  ],
+  "old": [
+   "Growth"
+  ]
+ },
+ {
+  "group": "cobalt-studio",
+  "kind": "when",
+  "q": "When did Cobalt Studio downgrade?",
+  "all": [
+   "September 15",
+   "09-15"
+  ],
+  "any": true
+ },
+ {
+  "group": "cobalt-studio",
+  "kind": "current",
+  "q": "How does Cobalt Studio pay?",
+  "all": [
+   "invoice"
+  ],
+  "old": [
+   "credit card"
+  ]
+ },
+ {
+  "group": "driftwood-foods",
+  "kind": "current",
+  "q": "Is Driftwood Foods still on a trial?",
+  "all": [
+   "Starter"
+  ]
+ },
+ {
+  "group": "driftwood-foods",
+  "kind": "current",
+  "q": "Do CSV exports still stop at 10,000 rows for Driftwood?",
+  "all": [
+   "fixed",
+   "3.19",
+   "every row",
+   "no row limit"
+  ],
+  "any": true
+ },
+ {
+  "group": "ember-robotics",
+  "kind": "current",
+  "q": "Who is Ember Robotics' customer success manager?",
+  "all": [
+   "Mark Lindqvist"
+  ],
+  "old": [
+   "Ana Ruiz"
+  ]
+ },
+ {
+  "group": "ember-robotics",
+  "kind": "history",
+  "q": "Who managed the Ember Robotics account before Mark?",
+  "all": [
+   "Ana Ruiz"
+  ]
+ },
+ {
+  "group": "ember-robotics",
+  "kind": "current",
+  "q": "How many seats does Ember Robotics have?",
+  "all": [
+   "60"
+  ],
+  "old": [
+   "40 seats"
+  ]
+ },
+ {
+  "group": "ember-robotics",
+  "kind": "current",
+  "q": "What did Ember Robotics ask for at the quarterly review?",
+  "all": [
+   "Enterprise"
+  ]
+ },
+ {
+  "group": "fjord-travel",
+  "kind": "current",
+  "q": "Is Fjord Travel still a customer?",
+  "all": [
+   "cancel"
+  ]
+ },
+ {
+  "group": "fjord-travel",
+  "kind": "history",
+  "q": "Why did Fjord Travel leave?",
+  "all": [
+   "booking platform"
+  ]
+ },
+ {
+  "group": "granite-legal",
+  "kind": "current",
+  "q": "What uptime SLA does Granite Legal have?",
+  "all": [
+   "99.95"
+  ],
+  "old": [
+   "99.9%"
+  ]
+ },
+ {
+  "group": "granite-legal",
+  "kind": "current",
+  "q": "Did we send Granite Legal our SOC 2 report?",
+  "all": [
+   "SOC 2"
+  ]
+ },
+ {
+  "group": "harbor-schools",
+  "kind": "current",
+  "q": "Who is the admin for Harbor Schools?",
+  "all": [
+   "Jorge Pinto"
+  ],
+  "old": [
+   "Maria Alves"
+  ]
+ },
+ {
+  "group": "harbor-schools",
+  "kind": "current",
+  "q": "What discount does Harbor Schools get?",
+  "all": [
+   "20%"
+  ]
+ },
+ {
+  "group": "harbor-schools",
+  "kind": "when",
+  "q": "When was the Harbor Schools nonprofit discount approved?",
+  "all": [
+   "September 5",
+   "09-05"
+  ],
+  "any": true
+ }
+]
